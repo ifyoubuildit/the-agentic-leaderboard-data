@@ -1,10 +1,30 @@
 {
-  "last_updated": "2026-12-14T09:22:20Z",
+  "last_updated": "2026-12-21T09:21:16Z",
   "total_agents_evaluated": 200,
   "scoring": "top100_v2",
   "leaderboard": [
     {
       "rank": 1,
+      "agent_name": "ECC",
+      "developer": "affaan-m",
+      "repository_url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "category": "Agent Framework",
+      "is_new_this_week": false,
+      "overall_score": 99.0,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 100.0
+      },
+      "community_mindshare": {
+        "github_stars": 325926,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 96.86
+      }
+    },
+    {
+      "rank": 2,
       "agent_name": "n8n",
       "developer": "n8n-io",
       "repository_url": "https://github.com/n8n-io/n8n",
@@ -17,14 +37,14 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 214091,
+        "github_stars": 214821,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 95.88
+        "mindshare_score": 95.84
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "agent_name": "AutoGPT",
       "developer": "Significant-Gravitas",
       "repository_url": "https://github.com/Significant-Gravitas/AutoGPT",
@@ -37,14 +57,14 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 188503,
+        "github_stars": 188655,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 94.92
+        "mindshare_score": 94.86
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "agent_name": "rea",
       "developer": "morluto",
       "repository_url": "https://github.com/morluto/rea",
@@ -57,30 +77,10 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 498850,
+        "github_stars": 506090,
         "hf_likes": 0,
         "paper_citations": 0,
         "mindshare_score": 100.0
-      }
-    },
-    {
-      "rank": 4,
-      "agent_name": "ECC",
-      "developer": "affaan-m",
-      "repository_url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "category": "Agent Framework",
-      "is_new_this_week": false,
-      "overall_score": 98.2,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 322600,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 94.2
       }
     },
     {
@@ -97,10 +97,10 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 396134,
+        "github_stars": 396553,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 98.57
+        "mindshare_score": 98.5
       }
     },
     {
@@ -117,10 +117,10 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 163032,
+        "github_stars": 163439,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 93.42
+        "mindshare_score": 93.38
       }
     },
     {
@@ -137,50 +137,50 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 150773,
+        "github_stars": 151018,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 93.11
+        "mindshare_score": 93.07
       }
     },
     {
       "rank": 8,
-      "agent_name": "caveman",
-      "developer": "JuliusBrussee",
-      "repository_url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "category": "Coding & Software Engineering",
-      "is_new_this_week": false,
-      "overall_score": 96.8,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 126646,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 89.84
-      }
-    },
-    {
-      "rank": 9,
       "agent_name": "crawl4ai",
       "developer": "unclecode",
       "repository_url": "https://github.com/unclecode/crawl4ai",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "category": "Data & Analytics",
       "is_new_this_week": false,
-      "overall_score": 96.7,
+      "overall_score": 96.6,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 88979,
+        "github_stars": 89250,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 89.54
+        "mindshare_score": 89.29
+      }
+    },
+    {
+      "rank": 9,
+      "agent_name": "caveman",
+      "developer": "JuliusBrussee",
+      "repository_url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "category": "Coding & Software Engineering",
+      "is_new_this_week": false,
+      "overall_score": 96.5,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 100.0
+      },
+      "community_mindshare": {
+        "github_stars": 127940,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 89.07
       }
     },
     {
@@ -191,40 +191,20 @@
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "category": "Coding & Software Engineering",
       "is_new_this_week": false,
-      "overall_score": 96.4,
+      "overall_score": 96.2,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 72239,
+        "github_stars": 72267,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 88.57
+        "mindshare_score": 88.1
       }
     },
     {
       "rank": 11,
-      "agent_name": "hermes-agent",
-      "developer": "NousResearch",
-      "repository_url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "category": "General AI Agent",
-      "is_new_this_week": false,
-      "overall_score": 96.2,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 95.0
-      },
-      "community_mindshare": {
-        "github_stars": 271927,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 96.74
-      }
-    },
-    {
-      "rank": 12,
       "agent_name": "graphify",
       "developer": "Graphify-Labs",
       "repository_url": "https://github.com/Graphify-Labs/graphify",
@@ -237,10 +217,30 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 160736,
+        "github_stars": 163366,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 92.5
+        "mindshare_score": 92.54
+      }
+    },
+    {
+      "rank": 12,
+      "agent_name": "hermes-agent",
+      "developer": "NousResearch",
+      "repository_url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "category": "General AI Agent",
+      "is_new_this_week": false,
+      "overall_score": 96.2,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 95.0
+      },
+      "community_mindshare": {
+        "github_stars": 275021,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 96.73
       }
     },
     {
@@ -257,10 +257,10 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 143941,
+        "github_stars": 145193,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 92.66
+        "mindshare_score": 92.64
       }
     },
     {
@@ -268,19 +268,19 @@
       "agent_name": "agentic-awesome-skills",
       "developer": "sickn33",
       "repository_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "category": "Coding & Software Engineering",
       "is_new_this_week": false,
-      "overall_score": 95.9,
+      "overall_score": 96.0,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 51477,
+        "github_stars": 53081,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 87.24
+        "mindshare_score": 87.33
       }
     },
     {
@@ -297,19 +297,19 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 46300,
+        "github_stars": 46587,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.77
+        "mindshare_score": 86.86
       }
     },
     {
       "rank": 16,
-      "agent_name": "llama_index",
-      "developer": "run-llama",
-      "repository_url": "https://github.com/run-llama/llama_index",
-      "description": "LlamaIndex is the document processing platform for AI",
-      "category": "Agent Framework",
+      "agent_name": "nanoclaw",
+      "developer": "nanocoai",
+      "repository_url": "https://github.com/nanocoai/nanoclaw",
+      "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
+      "category": "General AI Agent",
       "is_new_this_week": false,
       "overall_score": 95.7,
       "performance_metrics": {
@@ -317,10 +317,10 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 53258,
+        "github_stars": 31332,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.42
+        "mindshare_score": 86.32
       }
     },
     {
@@ -337,34 +337,14 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 34780,
+        "github_stars": 34854,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.19
+        "mindshare_score": 86.15
       }
     },
     {
       "rank": 18,
-      "agent_name": "nanoclaw",
-      "developer": "nanocoai",
-      "repository_url": "https://github.com/nanocoai/nanoclaw",
-      "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
-      "category": "General AI Agent",
-      "is_new_this_week": false,
-      "overall_score": 95.6,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 31276,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 86.14
-      }
-    },
-    {
-      "rank": 19,
       "agent_name": "codebase-memory-mcp",
       "developer": "DeusData",
       "repository_url": "https://github.com/DeusData/codebase-memory-mcp",
@@ -377,18 +357,18 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 50002,
+        "github_stars": 50221,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.13
+        "mindshare_score": 86.11
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "agent_name": "OmniRoute",
       "developer": "cheaper-inference",
       "repository_url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "DevOps & Infrastructure",
       "is_new_this_week": false,
       "overall_score": 95.6,
@@ -397,10 +377,30 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 93975,
+        "github_stars": 95336,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 90.54
+        "mindshare_score": 90.57
+      }
+    },
+    {
+      "rank": 20,
+      "agent_name": "hyperframes",
+      "developer": "heygen-com",
+      "repository_url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "category": "Multi-Modal Agent",
+      "is_new_this_week": false,
+      "overall_score": 95.5,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 111265,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 90.47
       }
     },
     {
@@ -408,7 +408,7 @@
       "agent_name": "career-ops",
       "developer": "career-ops-hq",
       "repository_url": "https://github.com/career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCod",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs local",
       "category": "Autonomous Agent",
       "is_new_this_week": false,
       "overall_score": 95.5,
@@ -417,34 +417,14 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 88338,
+        "github_stars": 89765,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 90.45
+        "mindshare_score": 90.47
       }
     },
     {
       "rank": 22,
-      "agent_name": "lobehub",
-      "developer": "lobehub",
-      "repository_url": "https://github.com/lobehub/lobehub",
-      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-      "category": "Chatbot & Conversational",
-      "is_new_this_week": false,
-      "overall_score": 95.5,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
-      },
-      "community_mindshare": {
-        "github_stars": 86666,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 90.42
-      }
-    },
-    {
-      "rank": 23,
       "agent_name": "ToolJet",
       "developer": "ToolJet",
       "repository_url": "https://github.com/ToolJet/ToolJet",
@@ -457,30 +437,50 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 41385,
+        "github_stars": 41401,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.73
+        "mindshare_score": 85.9
       }
     },
     {
-      "rank": 24,
-      "agent_name": "hyperframes",
-      "developer": "heygen-com",
-      "repository_url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "category": "Multi-Modal Agent",
+      "rank": 23,
+      "agent_name": "lobehub",
+      "developer": "lobehub",
+      "repository_url": "https://github.com/lobehub/lobehub",
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "category": "Chatbot & Conversational",
       "is_new_this_week": false,
-      "overall_score": 95.4,
+      "overall_score": 95.5,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 102399,
+        "github_stars": 86803,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 90.11
+        "mindshare_score": 90.38
+      }
+    },
+    {
+      "rank": 24,
+      "agent_name": "llama_index",
+      "developer": "run-llama",
+      "repository_url": "https://github.com/run-llama/llama_index",
+      "description": "LlamaIndex is the document processing platform for AI",
+      "category": "Data & Analytics",
+      "is_new_this_week": false,
+      "overall_score": 95.4,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 100.0
+      },
+      "community_mindshare": {
+        "github_stars": 53320,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 85.6
       }
     },
     {
@@ -497,10 +497,10 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 47688,
+        "github_stars": 47769,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.49
+        "mindshare_score": 85.46
       }
     },
     {
@@ -509,82 +509,22 @@
       "developer": "bytedance",
       "repository_url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "category": "Autonomous Agent",
+      "category": "Agent Framework",
       "is_new_this_week": false,
-      "overall_score": 95.4,
+      "overall_score": 95.3,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 86434,
+        "github_stars": 86664,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 89.91
+        "mindshare_score": 89.88
       }
     },
     {
       "rank": 27,
-      "agent_name": "posthog",
-      "developer": "PostHog",
-      "repository_url": "https://github.com/PostHog/posthog",
-      "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Stee",
-      "category": "Data & Analytics",
-      "is_new_this_week": false,
-      "overall_score": 95.3,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 41549,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 85.32
-      }
-    },
-    {
-      "rank": 28,
-      "agent_name": "cal.diy",
-      "developer": "calcom",
-      "repository_url": "https://github.com/calcom/cal.diy",
-      "description": "Scheduling infrastructure for absolutely everyone.",
-      "category": "Workflow Orchestration",
-      "is_new_this_week": false,
-      "overall_score": 95.3,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 50820,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 85.15
-      }
-    },
-    {
-      "rank": 29,
-      "agent_name": "claude-seo",
-      "developer": "AgriciDaniel",
-      "repository_url": "https://github.com/AgriciDaniel/claude-seo",
-      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions",
-      "category": "Data & Analytics",
-      "is_new_this_week": false,
-      "overall_score": 95.3,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 35764,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 85.12
-      }
-    },
-    {
-      "rank": 30,
       "agent_name": "claude-code-templates",
       "developer": "davila7",
       "repository_url": "https://github.com/davila7/claude-code-templates",
@@ -597,14 +537,34 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 35000,
+        "github_stars": 35149,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.96
+        "mindshare_score": 84.95
       }
     },
     {
-      "rank": 31,
+      "rank": 28,
+      "agent_name": "archify",
+      "developer": "tt-a1i",
+      "repository_url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "category": "Coding & Software Engineering",
+      "is_new_this_week": false,
+      "overall_score": 95.2,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.0
+      },
+      "community_mindshare": {
+        "github_stars": 112846,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 90.02
+      }
+    },
+    {
+      "rank": 29,
       "agent_name": "ai-engineering-from-scratch",
       "developer": "rohitg00",
       "repository_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
@@ -617,14 +577,14 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 83210,
+        "github_stars": 83784,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 90.12
+        "mindshare_score": 90.0
       }
     },
     {
-      "rank": 32,
+      "rank": 30,
       "agent_name": "OpenMausBot",
       "developer": "milind-soni",
       "repository_url": "https://github.com/milind-soni/OpenMausBot",
@@ -637,14 +597,14 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 32254,
+        "github_stars": 32991,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.77
+        "mindshare_score": 84.74
       }
     },
     {
-      "rank": 33,
+      "rank": 31,
       "agent_name": "deepagents",
       "developer": "langchain-ai",
       "repository_url": "https://github.com/langchain-ai/deepagents",
@@ -657,30 +617,70 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 31992,
+        "github_stars": 32130,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.71
+        "mindshare_score": 84.68
       }
     },
     {
-      "rank": 34,
-      "agent_name": "archify",
-      "developer": "tt-a1i",
-      "repository_url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "category": "Coding & Software Engineering",
+      "rank": 32,
+      "agent_name": "claude-seo",
+      "developer": "AgriciDaniel",
+      "repository_url": "https://github.com/AgriciDaniel/claude-seo",
+      "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions ",
+      "category": "Autonomous Agent",
       "is_new_this_week": false,
       "overall_score": 95.1,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.0
+        "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 109915,
+        "github_stars": 36438,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 89.94
+        "mindshare_score": 84.64
+      }
+    },
+    {
+      "rank": 33,
+      "agent_name": "gpt-researcher",
+      "developer": "assafelovic",
+      "repository_url": "https://github.com/assafelovic/gpt-researcher",
+      "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+      "category": "Research & Reasoning",
+      "is_new_this_week": false,
+      "overall_score": 95.0,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 100.0
+      },
+      "community_mindshare": {
+        "github_stars": 31266,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 84.39
+      }
+    },
+    {
+      "rank": 34,
+      "agent_name": "cal.diy",
+      "developer": "calcom",
+      "repository_url": "https://github.com/calcom/cal.diy",
+      "description": "Scheduling infrastructure for absolutely everyone.",
+      "category": "Workflow Orchestration",
+      "is_new_this_week": false,
+      "overall_score": 95.0,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 100.0
+      },
+      "community_mindshare": {
+        "github_stars": 50983,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 84.34
       }
     },
     {
@@ -691,16 +691,16 @@
       "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
       "category": "Agent Framework",
       "is_new_this_week": false,
-      "overall_score": 95.1,
+      "overall_score": 95.0,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 33996,
+        "github_stars": 34113,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.52
+        "mindshare_score": 84.28
       }
     },
     {
@@ -708,7 +708,7 @@
       "agent_name": "sim",
       "developer": "simstudioai",
       "repository_url": "https://github.com/simstudioai/sim",
-      "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "category": "Workflow Orchestration",
       "is_new_this_week": false,
       "overall_score": 95.0,
@@ -717,10 +717,10 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 30313,
+        "github_stars": 30336,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.28
+        "mindshare_score": 84.23
       }
     },
     {
@@ -737,10 +737,10 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 28877,
+        "github_stars": 28898,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.26
+        "mindshare_score": 84.22
       }
     },
     {
@@ -757,34 +757,54 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 84284,
+        "github_stars": 84847,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 89.46
+        "mindshare_score": 89.44
       }
     },
     {
       "rank": 39,
+      "agent_name": "orca",
+      "developer": "stablyai",
+      "repository_url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "category": "Workflow Orchestration",
+      "is_new_this_week": false,
+      "overall_score": 95.0,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 95.0
+      },
+      "community_mindshare": {
+        "github_stars": 200586,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 92.93
+      }
+    },
+    {
+      "rank": 40,
       "agent_name": "kestra",
       "developer": "kestra-io",
       "repository_url": "https://github.com/kestra-io/kestra",
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "category": "Workflow Orchestration",
       "is_new_this_week": false,
-      "overall_score": 95.0,
+      "overall_score": 94.9,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 30504,
+        "github_stars": 30557,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.13
+        "mindshare_score": 84.08
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "agent_name": "headroom",
       "developer": "headroomlabs-ai",
       "repository_url": "https://github.com/headroomlabs-ai/headroom",
@@ -797,14 +817,34 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 82048,
+        "github_stars": 82407,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 88.64
+        "mindshare_score": 88.62
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
+      "agent_name": "posthog",
+      "developer": "PostHog",
+      "repository_url": "https://github.com/PostHog/posthog",
+      "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Stee",
+      "category": "Data & Analytics",
+      "is_new_this_week": false,
+      "overall_score": 94.9,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 100.0
+      },
+      "community_mindshare": {
+        "github_stars": 41682,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 83.97
+      }
+    },
+    {
+      "rank": 43,
       "agent_name": "univer",
       "developer": "dream-num",
       "repository_url": "https://github.com/dream-num/univer",
@@ -817,14 +857,14 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 32645,
+        "github_stars": 32710,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 83.98
+        "mindshare_score": 83.94
       }
     },
     {
-      "rank": 42,
+      "rank": 44,
       "agent_name": "signoz",
       "developer": "SigNoz",
       "repository_url": "https://github.com/SigNoz/signoz",
@@ -837,14 +877,34 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 32844,
+        "github_stars": 32872,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 83.88
+        "mindshare_score": 83.84
       }
     },
     {
-      "rank": 43,
+      "rank": 45,
+      "agent_name": "anything-llm",
+      "developer": "Mintplex-Labs",
+      "repository_url": "https://github.com/Mintplex-Labs/anything-llm",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+      "category": "Chatbot & Conversational",
+      "is_new_this_week": false,
+      "overall_score": 94.9,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 69461,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 88.33
+      }
+    },
+    {
+      "rank": 46,
       "agent_name": "last30days-skill",
       "developer": "mvanhorn",
       "repository_url": "https://github.com/mvanhorn/last30days-skill",
@@ -857,74 +917,34 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 84262,
+        "github_stars": 86301,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 89.01
+        "mindshare_score": 88.98
       }
     },
     {
-      "rank": 44,
-      "agent_name": "orca",
-      "developer": "stablyai",
-      "repository_url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "category": "DevOps & Infrastructure",
-      "is_new_this_week": false,
-      "overall_score": 94.8,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 95.0
-      },
-      "community_mindshare": {
-        "github_stars": 181306,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 92.45
-      }
-    },
-    {
-      "rank": 45,
-      "agent_name": "anything-llm",
-      "developer": "Mintplex-Labs",
-      "repository_url": "https://github.com/Mintplex-Labs/anything-llm",
-      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
-      "category": "Chatbot & Conversational",
-      "is_new_this_week": false,
-      "overall_score": 94.8,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
-      },
-      "community_mindshare": {
-        "github_stars": 69209,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 88.14
-      }
-    },
-    {
-      "rank": 46,
+      "rank": 47,
       "agent_name": "mem0",
       "developer": "mem0ai",
       "repository_url": "https://github.com/mem0ai/mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "category": "DevOps & Infrastructure",
       "is_new_this_week": false,
-      "overall_score": 94.7,
+      "overall_score": 94.8,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 70463,
+        "github_stars": 70774,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 88.0
+        "mindshare_score": 88.08
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "agent_name": "paperclip",
       "developer": "paperclipai",
       "repository_url": "https://github.com/paperclipai/paperclip",
@@ -937,14 +957,14 @@
         "reliability_success_rate_pct": 95.0
       },
       "community_mindshare": {
-        "github_stars": 121726,
+        "github_stars": 123404,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 91.99
+        "mindshare_score": 92.0
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "agent_name": "netbird",
       "developer": "netbirdio",
       "repository_url": "https://github.com/netbirdio/netbird",
@@ -957,34 +977,34 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 31759,
+        "github_stars": 31959,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 83.22
-      }
-    },
-    {
-      "rank": 49,
-      "agent_name": "budibase",
-      "developer": "Budibase",
-      "repository_url": "https://github.com/Budibase/budibase",
-      "description": "AI agents, automations and apps that run your operations. Model agnostic.",
-      "category": "Workflow Orchestration",
-      "is_new_this_week": false,
-      "overall_score": 94.6,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 28471,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 83.08
+        "mindshare_score": 83.21
       }
     },
     {
       "rank": 50,
+      "agent_name": "ARTEX",
+      "developer": "BaaRai",
+      "repository_url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "category": "Autonomous Agent",
+      "is_new_this_week": false,
+      "overall_score": 94.6,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.0
+      },
+      "community_mindshare": {
+        "github_stars": 48117,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 88.39
+      }
+    },
+    {
+      "rank": 51,
       "agent_name": "LibreChat",
       "developer": "LibreChat-AI",
       "repository_url": "https://github.com/LibreChat-AI/LibreChat",
@@ -997,14 +1017,14 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 48196,
+        "github_stars": 48425,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 87.49
+        "mindshare_score": 87.46
       }
     },
     {
-      "rank": 51,
+      "rank": 52,
       "agent_name": "goose",
       "developer": "aaif-goose",
       "repository_url": "https://github.com/aaif-goose/goose",
@@ -1017,54 +1037,14 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 57636,
+        "github_stars": 57959,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 87.47
-      }
-    },
-    {
-      "rank": 52,
-      "agent_name": "gpt-researcher",
-      "developer": "assafelovic",
-      "repository_url": "https://github.com/assafelovic/gpt-researcher",
-      "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-      "category": "Research & Reasoning",
-      "is_new_this_week": false,
-      "overall_score": 94.6,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 31173,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 82.86
+        "mindshare_score": 87.44
       }
     },
     {
       "rank": 53,
-      "agent_name": "deepseek-harness",
-      "developer": "deepseek-ai",
-      "repository_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "category": "Agent Framework",
-      "is_new_this_week": false,
-      "overall_score": 94.6,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 92.4
-      },
-      "community_mindshare": {
-        "github_stars": 294709,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 96.14
-      }
-    },
-    {
-      "rank": 54,
       "agent_name": "openwork",
       "developer": "different-ai",
       "repository_url": "https://github.com/different-ai/openwork",
@@ -1077,34 +1057,34 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 24772,
+        "github_stars": 24833,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.81
+        "mindshare_score": 82.78
       }
     },
     {
-      "rank": 55,
-      "agent_name": "langflow",
-      "developer": "langflow-ai",
-      "repository_url": "https://github.com/langflow-ai/langflow",
-      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "rank": 54,
+      "agent_name": "budibase",
+      "developer": "Budibase",
+      "repository_url": "https://github.com/Budibase/budibase",
+      "description": "AI agents, automations and apps that run your operations. Model agnostic.",
       "category": "Workflow Orchestration",
       "is_new_this_week": false,
       "overall_score": 94.5,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 95.0
+        "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 157267,
+        "github_stars": 28481,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 91.54
+        "mindshare_score": 82.71
       }
     },
     {
-      "rank": 56,
+      "rank": 55,
       "agent_name": "oh-my-openagent",
       "developer": "code-yeongyu",
       "repository_url": "https://github.com/code-yeongyu/oh-my-openagent",
@@ -1117,74 +1097,54 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 71516,
+        "github_stars": 71612,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 87.98
+        "mindshare_score": 87.93
       }
     },
     {
-      "rank": 57,
-      "agent_name": "gemini-cli",
-      "developer": "google-gemini",
-      "repository_url": "https://github.com/google-gemini/gemini-cli",
-      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "category": "Chatbot & Conversational",
+      "rank": 56,
+      "agent_name": "langflow",
+      "developer": "langflow-ai",
+      "repository_url": "https://github.com/langflow-ai/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "category": "Workflow Orchestration",
       "is_new_this_week": false,
-      "overall_score": 94.4,
+      "overall_score": 94.5,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 95.0
       },
       "community_mindshare": {
-        "github_stars": 109962,
+        "github_stars": 157407,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 91.12
+        "mindshare_score": 91.38
+      }
+    },
+    {
+      "rank": 57,
+      "agent_name": "deepseek-harness",
+      "developer": "deepseek-ai",
+      "repository_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "category": "Agent Framework",
+      "is_new_this_week": false,
+      "overall_score": 94.4,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 92.4
+      },
+      "community_mindshare": {
+        "github_stars": 298128,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 95.8
       }
     },
     {
       "rank": 58,
-      "agent_name": "CowAgent",
-      "developer": "zhayujie",
-      "repository_url": "https://github.com/zhayujie/CowAgent",
-      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "category": "General AI Agent",
-      "is_new_this_week": false,
-      "overall_score": 94.4,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.0
-      },
-      "community_mindshare": {
-        "github_stars": 48339,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 87.59
-      }
-    },
-    {
-      "rank": 59,
-      "agent_name": "ARTEX",
-      "developer": "BaaRai",
-      "repository_url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "category": "Autonomous Agent",
-      "is_new_this_week": false,
-      "overall_score": 94.4,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.0
-      },
-      "community_mindshare": {
-        "github_stars": 40813,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 87.59
-      }
-    },
-    {
-      "rank": 60,
       "agent_name": "cherry-studio",
       "developer": "CherryHQ",
       "repository_url": "https://github.com/CherryHQ/cherry-studio",
@@ -1197,14 +1157,34 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 54410,
+        "github_stars": 54664,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.87
+        "mindshare_score": 86.85
       }
     },
     {
-      "rank": 61,
+      "rank": 59,
+      "agent_name": "CowAgent",
+      "developer": "zhayujie",
+      "repository_url": "https://github.com/zhayujie/CowAgent",
+      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "category": "General AI Agent",
+      "is_new_this_week": false,
+      "overall_score": 94.4,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.0
+      },
+      "community_mindshare": {
+        "github_stars": 48443,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 87.55
+      }
+    },
+    {
+      "rank": 60,
       "agent_name": "xerj",
       "developer": "xerj-org",
       "repository_url": "https://github.com/xerj-org/xerj",
@@ -1217,10 +1197,30 @@
         "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 27212,
+        "github_stars": 27992,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.13
+        "mindshare_score": 82.12
+      }
+    },
+    {
+      "rank": 61,
+      "agent_name": "gemini-cli",
+      "developer": "google-gemini",
+      "repository_url": "https://github.com/google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "category": "General AI Agent",
+      "is_new_this_week": false,
+      "overall_score": 94.3,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 95.0
+      },
+      "community_mindshare": {
+        "github_stars": 110150,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 90.86
       }
     },
     {
@@ -1237,19 +1237,19 @@
         "reliability_success_rate_pct": 94.2
       },
       "community_mindshare": {
-        "github_stars": 77324,
+        "github_stars": 77779,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 92.23
+        "mindshare_score": 92.21
       }
     },
     {
       "rank": 63,
-      "agent_name": "tidb",
-      "developer": "pingcap",
-      "repository_url": "https://github.com/pingcap/tidb",
-      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
-      "category": "Data & Analytics",
+      "agent_name": "Vibe-Trading",
+      "developer": "HKUDS",
+      "repository_url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "category": "Autonomous Agent",
       "is_new_this_week": false,
       "overall_score": 94.2,
       "performance_metrics": {
@@ -1257,19 +1257,19 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 40832,
+        "github_stars": 41177,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.13
+        "mindshare_score": 86.2
       }
     },
     {
       "rank": 64,
-      "agent_name": "Vibe-Trading",
-      "developer": "HKUDS",
-      "repository_url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "category": "Autonomous Agent",
+      "agent_name": "tidb",
+      "developer": "pingcap",
+      "repository_url": "https://github.com/pingcap/tidb",
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+      "category": "Data & Analytics",
       "is_new_this_week": false,
       "overall_score": 94.1,
       "performance_metrics": {
@@ -1277,30 +1277,30 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 40052,
+        "github_stars": 40847,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 86.11
+        "mindshare_score": 86.09
       }
     },
     {
       "rank": 65,
-      "agent_name": "openhuman",
-      "developer": "tinyhumansai",
-      "repository_url": "https://github.com/tinyhumansai/openhuman",
-      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-      "category": "Agent Framework",
+      "agent_name": "dsh-Go",
+      "developer": "ccch1mneyyy",
+      "repository_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "category": "Browser & Computer Use",
       "is_new_this_week": false,
       "overall_score": 94.0,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
+        "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 43170,
+        "github_stars": 67955,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.65
+        "mindshare_score": 86.34
       }
     },
     {
@@ -1317,50 +1317,50 @@
         "reliability_success_rate_pct": 94.2
       },
       "community_mindshare": {
-        "github_stars": 122847,
+        "github_stars": 123648,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 90.93
+        "mindshare_score": 90.92
       }
     },
     {
       "rank": 67,
-      "agent_name": "page-agent",
-      "developer": "alibaba",
-      "repository_url": "https://github.com/alibaba/page-agent",
-      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
-      "category": "Browser & Computer Use",
-      "is_new_this_week": false,
-      "overall_score": 93.9,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 29813,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 80.75
-      }
-    },
-    {
-      "rank": 68,
       "agent_name": "Codewhale",
       "developer": "codewhale-hq",
       "repository_url": "https://github.com/codewhale-hq/Codewhale",
       "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
       "category": "Coding & Software Engineering",
       "is_new_this_week": false,
-      "overall_score": 93.9,
+      "overall_score": 93.8,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 41254,
+        "github_stars": 41299,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.2
+        "mindshare_score": 85.16
+      }
+    },
+    {
+      "rank": 68,
+      "agent_name": "openhuman",
+      "developer": "tinyhumansai",
+      "repository_url": "https://github.com/tinyhumansai/openhuman",
+      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "category": "Agent Framework",
+      "is_new_this_week": false,
+      "overall_score": 93.8,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 43267,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 85.05
       }
     },
     {
@@ -1377,10 +1377,10 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 33770,
+        "github_stars": 33856,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.09
+        "mindshare_score": 85.05
       }
     },
     {
@@ -1397,34 +1397,14 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 41116,
+        "github_stars": 41616,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.71
+        "mindshare_score": 85.74
       }
     },
     {
       "rank": 71,
-      "agent_name": "agents",
-      "developer": "wshobson",
-      "repository_url": "https://github.com/wshobson/agents",
-      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "category": "Agent Framework",
-      "is_new_this_week": false,
-      "overall_score": 93.8,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.0
-      },
-      "community_mindshare": {
-        "github_stars": 43568,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 85.71
-      }
-    },
-    {
-      "rank": 72,
       "agent_name": "openai-agents-python",
       "developer": "openai",
       "repository_url": "https://github.com/openai/openai-agents-python",
@@ -1437,14 +1417,14 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 31232,
+        "github_stars": 31441,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.86
+        "mindshare_score": 84.85
       }
     },
     {
-      "rank": 73,
+      "rank": 72,
       "agent_name": "composio",
       "developer": "ComposioHQ",
       "repository_url": "https://github.com/ComposioHQ/composio",
@@ -1457,14 +1437,54 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 31593,
+        "github_stars": 31692,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.84
+        "mindshare_score": 84.8
+      }
+    },
+    {
+      "rank": 73,
+      "agent_name": "book-to-skill",
+      "developer": "virgiliojr94",
+      "repository_url": "https://github.com/virgiliojr94/book-to-skill",
+      "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+      "category": "Data & Analytics",
+      "is_new_this_week": false,
+      "overall_score": 93.7,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.0
+      },
+      "community_mindshare": {
+        "github_stars": 40656,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 85.44
       }
     },
     {
       "rank": 74,
+      "agent_name": "ai",
+      "developer": "vercel",
+      "repository_url": "https://github.com/vercel/ai",
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
+      "category": "Agent Framework",
+      "is_new_this_week": false,
+      "overall_score": 93.7,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 28673,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 84.74
+      }
+    },
+    {
+      "rank": 75,
       "agent_name": "ollama",
       "developer": "ollama",
       "repository_url": "https://github.com/ollama/ollama",
@@ -1477,14 +1497,34 @@
         "reliability_success_rate_pct": 92.4
       },
       "community_mindshare": {
-        "github_stars": 190166,
+        "github_stars": 190912,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 93.5
+        "mindshare_score": 93.47
       }
     },
     {
-      "rank": 75,
+      "rank": 76,
+      "agent_name": "freefall",
+      "developer": "walidboulanouar",
+      "repository_url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "category": "Browser & Computer Use",
+      "is_new_this_week": true,
+      "overall_score": 93.7,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.0
+      },
+      "community_mindshare": {
+        "github_stars": 37181,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 85.41
+      }
+    },
+    {
+      "rank": 77,
       "agent_name": "FinceptTerminal",
       "developer": "Fincept-Corporation",
       "repository_url": "https://github.com/Fincept-Corporation/FinceptTerminal",
@@ -1497,54 +1537,34 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 34746,
+        "github_stars": 34920,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.71
+        "mindshare_score": 84.68
       }
     },
     {
-      "rank": 76,
-      "agent_name": "ai",
-      "developer": "vercel",
-      "repository_url": "https://github.com/vercel/ai",
-      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
-      "category": "Agent Framework",
-      "is_new_this_week": false,
-      "overall_score": 93.6,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
-      },
-      "community_mindshare": {
-        "github_stars": 28545,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 84.53
-      }
-    },
-    {
-      "rank": 77,
-      "agent_name": "dsh-Go",
-      "developer": "ccch1mneyyy",
-      "repository_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "rank": 78,
+      "agent_name": "page-agent",
+      "developer": "alibaba",
+      "repository_url": "https://github.com/alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
       "category": "Browser & Computer Use",
       "is_new_this_week": false,
       "overall_score": 93.6,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.0
+        "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 52673,
+        "github_stars": 29805,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.21
+        "mindshare_score": 79.92
       }
     },
     {
-      "rank": 78,
+      "rank": 79,
       "agent_name": "obscura",
       "developer": "h4ckf0r0day",
       "repository_url": "https://github.com/h4ckf0r0day/obscura",
@@ -1557,14 +1577,34 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 41237,
+        "github_stars": 42312,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 85.08
+        "mindshare_score": 85.16
       }
     },
     {
-      "rank": 79,
+      "rank": 80,
+      "agent_name": "agents",
+      "developer": "wshobson",
+      "repository_url": "https://github.com/wshobson/agents",
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+      "category": "Coding & Software Engineering",
+      "is_new_this_week": false,
+      "overall_score": 93.6,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.0
+      },
+      "community_mindshare": {
+        "github_stars": 43995,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 85.15
+      }
+    },
+    {
+      "rank": 81,
       "agent_name": "firecrawl",
       "developer": "firecrawl",
       "repository_url": "https://github.com/firecrawl/firecrawl",
@@ -1577,39 +1617,19 @@
         "reliability_success_rate_pct": 92.4
       },
       "community_mindshare": {
-        "github_stars": 220183,
+        "github_stars": 222478,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 93.12
+        "mindshare_score": 93.11
       }
     },
     {
-      "rank": 80,
-      "agent_name": "book-to-skill",
-      "developer": "virgiliojr94",
-      "repository_url": "https://github.com/virgiliojr94/book-to-skill",
-      "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-      "category": "Data & Analytics",
-      "is_new_this_week": false,
-      "overall_score": 93.6,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.0
-      },
-      "community_mindshare": {
-        "github_stars": 40324,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 85.0
-      }
-    },
-    {
-      "rank": 81,
+      "rank": 82,
       "agent_name": "DeepTutor",
       "developer": "HKUDS",
       "repository_url": "https://github.com/HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
-      "category": "General AI Agent",
+      "category": "Chatbot & Conversational",
       "is_new_this_week": false,
       "overall_score": 93.5,
       "performance_metrics": {
@@ -1617,39 +1637,19 @@
         "reliability_success_rate_pct": 95.0
       },
       "community_mindshare": {
-        "github_stars": 67340,
+        "github_stars": 68500,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 88.33
-      }
-    },
-    {
-      "rank": 82,
-      "agent_name": "infisical",
-      "developer": "Infisical",
-      "repository_url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "category": "DevOps & Infrastructure",
-      "is_new_this_week": false,
-      "overall_score": 93.5,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
-      },
-      "community_mindshare": {
-        "github_stars": 34056,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 84.11
+        "mindshare_score": 88.37
       }
     },
     {
       "rank": 83,
-      "agent_name": "rocketride-server",
-      "developer": "rocketride-org",
-      "repository_url": "https://github.com/rocketride-org/rocketride-server",
-      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
-      "category": "Agent Framework",
+      "agent_name": "cs249r_book",
+      "developer": "harvard-edge",
+      "repository_url": "https://github.com/harvard-edge/cs249r_book",
+      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+      "category": "General AI Agent",
       "is_new_this_week": false,
       "overall_score": 93.5,
       "performance_metrics": {
@@ -1657,10 +1657,10 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 19873,
+        "github_stars": 30582,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.11
+        "mindshare_score": 84.15
       }
     },
     {
@@ -1677,14 +1677,74 @@
         "reliability_success_rate_pct": 95.0
       },
       "community_mindshare": {
-        "github_stars": 61859,
+        "github_stars": 62098,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 88.3
+        "mindshare_score": 88.27
       }
     },
     {
       "rank": 85,
+      "agent_name": "infisical",
+      "developer": "Infisical",
+      "repository_url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "category": "DevOps & Infrastructure",
+      "is_new_this_week": false,
+      "overall_score": 93.5,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 34353,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 84.06
+      }
+    },
+    {
+      "rank": 86,
+      "agent_name": "rocketride-server",
+      "developer": "rocketride-org",
+      "repository_url": "https://github.com/rocketride-org/rocketride-server",
+      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+      "category": "Agent Framework",
+      "is_new_this_week": false,
+      "overall_score": 93.5,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 19827,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 84.05
+      }
+    },
+    {
+      "rank": 87,
+      "agent_name": "smolagents",
+      "developer": "huggingface",
+      "repository_url": "https://github.com/huggingface/smolagents",
+      "description": "🤗 smolagents: a barebones library for agents that think in code.",
+      "category": "Multi-Modal Agent",
+      "is_new_this_week": false,
+      "overall_score": 93.5,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 30923,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 84.03
+      }
+    },
+    {
+      "rank": 88,
       "agent_name": "activepieces",
       "developer": "activepieces",
       "repository_url": "https://github.com/activepieces/activepieces",
@@ -1697,54 +1757,14 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 26082,
+        "github_stars": 26224,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 84.03
+        "mindshare_score": 84.02
       }
     },
     {
-      "rank": 86,
-      "agent_name": "cs249r_book",
-      "developer": "harvard-edge",
-      "repository_url": "https://github.com/harvard-edge/cs249r_book",
-      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-      "category": "Research & Reasoning",
-      "is_new_this_week": false,
-      "overall_score": 93.4,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
-      },
-      "community_mindshare": {
-        "github_stars": 30472,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 83.87
-      }
-    },
-    {
-      "rank": 87,
-      "agent_name": "smolagents",
-      "developer": "huggingface",
-      "repository_url": "https://github.com/huggingface/smolagents",
-      "description": "🤗 smolagents: a barebones library for agents that think in code.",
-      "category": "Multi-Modal Agent",
-      "is_new_this_week": false,
-      "overall_score": 93.4,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
-      },
-      "community_mindshare": {
-        "github_stars": 30810,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 83.82
-      }
-    },
-    {
-      "rank": 88,
+      "rank": 89,
       "agent_name": "multica",
       "developer": "multica-ai",
       "repository_url": "https://github.com/multica-ai/multica",
@@ -1757,30 +1777,10 @@
         "reliability_success_rate_pct": 95.0
       },
       "community_mindshare": {
-        "github_stars": 60395,
+        "github_stars": 61141,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 87.9
-      }
-    },
-    {
-      "rank": 89,
-      "agent_name": "scientific-agent-skills",
-      "developer": "K-Dense-AI",
-      "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigrav",
-      "category": "Research & Reasoning",
-      "is_new_this_week": false,
-      "overall_score": 93.4,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 100.0
-      },
-      "community_mindshare": {
-        "github_stars": 60509,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 79.09
+        "mindshare_score": 87.91
       }
     },
     {
@@ -1797,10 +1797,10 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 22654,
+        "github_stars": 22764,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 83.49
+        "mindshare_score": 83.47
       }
     },
     {
@@ -1809,18 +1809,18 @@
       "developer": "pascalorg",
       "repository_url": "https://github.com/pascalorg/editor",
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-      "category": "Multi-Modal Agent",
+      "category": "Browser & Computer Use",
       "is_new_this_week": false,
-      "overall_score": 93.3,
+      "overall_score": 93.2,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 26216,
+        "github_stars": 26560,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 83.44
+        "mindshare_score": 83.24
       }
     },
     {
@@ -1837,94 +1837,54 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 28973,
+        "github_stars": 29370,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.98
+        "mindshare_score": 83.01
       }
     },
     {
       "rank": 93,
-      "agent_name": "jan",
-      "developer": "janhq",
-      "repository_url": "https://github.com/janhq/jan",
-      "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
-      "category": "Chatbot & Conversational",
+      "agent_name": "scientific-agent-skills",
+      "developer": "K-Dense-AI",
+      "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigrav",
+      "category": "Research & Reasoning",
       "is_new_this_week": false,
-      "overall_score": 93.0,
+      "overall_score": 93.1,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 97.4
+        "reliability_success_rate_pct": 100.0
       },
       "community_mindshare": {
-        "github_stars": 46655,
+        "github_stars": 61166,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.63
+        "mindshare_score": 78.32
       }
     },
     {
       "rank": 94,
-      "agent_name": "ponytail",
-      "developer": "DietrichGebert",
-      "repository_url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "category": "Coding & Software Engineering",
+      "agent_name": "Decepticon",
+      "developer": "BitterSecurity",
+      "repository_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "category": "Autonomous Agent",
       "is_new_this_week": false,
-      "overall_score": 93.0,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 91.4
-      },
-      "community_mindshare": {
-        "github_stars": 212654,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 93.06
-      }
-    },
-    {
-      "rank": 95,
-      "agent_name": "conductor",
-      "developer": "conductor-oss",
-      "repository_url": "https://github.com/conductor-oss/conductor",
-      "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
-      "category": "Workflow Orchestration",
-      "is_new_this_week": false,
-      "overall_score": 93.0,
+      "overall_score": 93.1,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 32585,
+        "github_stars": 21338,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.37
+        "mindshare_score": 82.83
       }
     },
     {
-      "rank": 96,
-      "agent_name": "qlib",
-      "developer": "microsoft",
-      "repository_url": "https://github.com/microsoft/qlib",
-      "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github",
-      "category": "Data & Analytics",
-      "is_new_this_week": false,
-      "overall_score": 93.0,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 95.0
-      },
-      "community_mindshare": {
-        "github_stars": 51067,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 86.56
-      }
-    },
-    {
-      "rank": 97,
+      "rank": 95,
       "agent_name": "autoclip",
       "developer": "zhouxiaoka",
       "repository_url": "https://github.com/zhouxiaoka/autoclip",
@@ -1937,14 +1897,34 @@
         "reliability_success_rate_pct": 97.0
       },
       "community_mindshare": {
-        "github_stars": 24128,
+        "github_stars": 24730,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 83.05
+        "mindshare_score": 83.12
       }
     },
     {
-      "rank": 98,
+      "rank": 96,
+      "agent_name": "conductor",
+      "developer": "conductor-oss",
+      "repository_url": "https://github.com/conductor-oss/conductor",
+      "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+      "category": "Workflow Orchestration",
+      "is_new_this_week": false,
+      "overall_score": 92.9,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 97.4
+      },
+      "community_mindshare": {
+        "github_stars": 32595,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 82.33
+      }
+    },
+    {
+      "rank": 97,
       "agent_name": "atuin",
       "developer": "atuinsh",
       "repository_url": "https://github.com/atuinsh/atuin",
@@ -1957,50 +1937,70 @@
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 33032,
+        "github_stars": 33060,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.28
+        "mindshare_score": 82.13
       }
     },
     {
-      "rank": 99,
-      "agent_name": "agno",
-      "developer": "agno-agi",
-      "repository_url": "https://github.com/agno-agi/agno",
-      "description": "The self-managing agent platform",
-      "category": "Agent Framework",
-      "is_new_this_week": false,
-      "overall_score": 92.9,
-      "performance_metrics": {
-        "tool_selection_quality_pct": 100.0,
-        "reliability_success_rate_pct": 95.0
-      },
-      "community_mindshare": {
-        "github_stars": 43499,
-        "hf_likes": 0,
-        "paper_citations": 0,
-        "mindshare_score": 86.39
-      }
-    },
-    {
-      "rank": 100,
+      "rank": 98,
       "agent_name": "openshell",
       "developer": "ai-openshell",
       "repository_url": "https://github.com/ai-openshell/openshell",
       "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
       "category": "DevOps & Infrastructure",
       "is_new_this_week": false,
-      "overall_score": 92.8,
+      "overall_score": 92.9,
       "performance_metrics": {
         "tool_selection_quality_pct": 100.0,
         "reliability_success_rate_pct": 97.4
       },
       "community_mindshare": {
-        "github_stars": 22450,
+        "github_stars": 22630,
         "hf_likes": 0,
         "paper_citations": 0,
-        "mindshare_score": 82.0
+        "mindshare_score": 82.09
+      }
+    },
+    {
+      "rank": 99,
+      "agent_name": "ponytail",
+      "developer": "DietrichGebert",
+      "repository_url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "category": "Coding & Software Engineering",
+      "is_new_this_week": false,
+      "overall_score": 92.8,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 91.4
+      },
+      "community_mindshare": {
+        "github_stars": 217436,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 92.52
+      }
+    },
+    {
+      "rank": 100,
+      "agent_name": "agno",
+      "developer": "agno-agi",
+      "repository_url": "https://github.com/agno-agi/agno",
+      "description": "The proactive agent platform",
+      "category": "Agent Framework",
+      "is_new_this_week": false,
+      "overall_score": 92.8,
+      "performance_metrics": {
+        "tool_selection_quality_pct": 100.0,
+        "reliability_success_rate_pct": 95.0
+      },
+      "community_mindshare": {
+        "github_stars": 43569,
+        "hf_likes": 0,
+        "paper_citations": 0,
+        "mindshare_score": 86.13
       }
     }
   ]
